@@ -1,1 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cong Thanh</title>
+  <style>
+    :root { --bg: #ffffff; --text: #1a1a1a; --muted: #666666; --accent: #0066cc; --border: #eaeaea; }
+    [data-theme="dark"] { --bg: #111111; --text: #f0f0f0; --muted: #999999; --accent: #4da3ff; --border: #2a2a2a; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 640px; margin: 50px auto; padding: 0 20px;
+      line-height: 1.65; background: var(--bg); color: var(--text); transition: 0.2s;
+    }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+    button { background: none; border: 1px solid var(--border); color: var(--text); padding: 5px 10px; border-radius: 6px; cursor: pointer; }
+    h1 { font-size: 1.8rem; margin: 0 0 8px 0; }
+    h2 { font-size: 1.1rem; margin-top: 35px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    ul { padding-left: 18px; }
+    li { margin-bottom: 10px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Hi there, I am Cong Thanh</h1>
+    </div>
+    <button onclick="document.body.dataset.theme = document.body.dataset.theme === 'dark' ? '' : 'dark'">🌓</button>
+  </header>
+<br>
+  <p>This is my storage space.</p>
 
+  <h2>Projects</h2>
+  <ul>
+    <li><a href="#">No project yet</a></li>
+  </ul>
+
+  <h2>Note and Posts</h2>
+  <ul>
+    <li><a href="#">No post</a> <span class="muted">· 2026</span></li>
+  </ul>
+
+  <h2>Connect</h2>
+  <p>
+    <a href="https://github.com">GitHub</a> · 
+    <a href="mailto: congthanhdo.contact@gmail.com">Email</a>
+  </p>
+<br>
+<br>
+This page was created in late 2026.
+</body>
+</html>
